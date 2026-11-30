@@ -70,3 +70,9 @@ Spec: `evaluation/next_run_prompt.md`. Re-read this file after any context reset
   - New scores (all 35): baseline 67.1, baseline_repeat 68.6, paragraph 60.0, paragraph_matched 67.1, chunk_paper 84.3, no_embedding 87.1. Agreement 87.9% exact, kappa 0.819 on all 182 candidates.
   - Totals for the five new runs, recomputed: 219 calls, 5.66M input tokens, 0.26M output tokens, $24.76 list price, 0.91 h model latency. Extra grading: Opus about 78k tokens, Sonnet about 523k.
   - Not fixable: sample size (35 questions), list-price costs. Nothing committed or pushed.
+
+## Q24 grade correction (2026-11-30), supersedes the "all 35" scores above
+- A grader validation test (`runs/_grading/validation_test/`) showed the answer shared by baseline, chunk_paragraph, chunk_paragraph_matched, chunk_paper and no_embedding on Q24 (label B) wrongly says a3_in1k has the lowest mean top-1. Both original graders gave 2; the rubric caps a wrong peripheral claim at 1. Q24 B is now 1 in `grades_adjudicated.jsonl`; `grade.py check` passes (182 grades, 0 problems) and `summarize` was re-run.
+- Corrected scores (all 35 / text-involving 28): baseline 65.7 / 62.5, baseline_repeat 68.6 / 62.5, paragraph 58.6 / 53.6, matched 65.7 / 62.5, chunk_paper 82.9 / 83.9, no_embedding 85.7 / 87.5. Table-only is 78.6 for the five runs that share the baseline answers and 92.9 for baseline_repeat.
+- Paired against baseline: baseline_repeat +0.06 (-0.06 to +0.17, 3/31/1); other differences unchanged (no_embedding +0.40, chunk_paper +0.34, matched +0.00, paragraph -0.14). Generation errors per run: 6, 4, 7, 11, 8, 7 (baseline, repeat, paragraph, matched, chunk_paper, no_embedding).
+- README, `evaluation/analysis_notes.md`, `runs/_grading/adjudication.md` and the deck (`PaperAgent_v2.pptx`) were updated. Nothing committed or pushed.

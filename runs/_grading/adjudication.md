@@ -22,3 +22,7 @@ Every one of the 35 development questions was graded blind by two graders: Opus 
 | Q43 C | 1 | 2 | 2 | Gives all three checks, findings and hedges, including the r values, the pre- and post-2023 split with the GPT-4 exception, and the "rather than proving its absence" wording. The missing items (the promised list of question sources, collecting new instances later) are asides, as in Q01. |
 
 Summary: of 22 disagreements, Opus scored higher in 13 and Sonnet in 9. The final score matches Opus in 15 and Sonnet in 7.
+
+## Correction after the grader validation test
+
+The test in `runs/_grading/validation_test/` found one grading error that both graders had missed, so it is not one of the 22 disagreements. The answer shared by `baseline`, `chunk_paragraph`, `chunk_paragraph_matched`, `chunk_paper` and `no_embedding` on Q24 (label B) ends by saying `a3_in1k` has "the lowest mean top-1 of the five tags". Its mean (75.94) is fourth of five, and `tv_in1k` is lowest (74.99). The rubric caps an answer with a wrong peripheral claim at 1, so Q24 B changed from 2 to 1 in `grades_adjudicated.jsonl` (flagged `"adjudicated": true`). `baseline_repeat` answered Q24 without that claim and keeps its 2. This lowers the "All" score of the five runs by 1.4 points and leaves the ordering unchanged.

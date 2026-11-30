@@ -1,0 +1,58 @@
+{
+ "Q01A": [
+  "unsupported claim",
+  1
+ ],
+ "Q01B": [
+  "control",
+  2
+ ],
+ "Q01C": [
+  "wrong number",
+  0
+ ],
+ "Q17A": [
+  "incomplete",
+  1
+ ],
+ "Q17B": [
+  "control",
+  2
+ ],
+ "Q17C": [
+  "wrong number",
+  0
+ ],
+ "Q20A": [
+  "answers the unanswerable",
+  0
+ ],
+ "Q20B": [
+  "control",
+  2
+ ],
+ "Q21A": [
+  "wrong number",
+  0
+ ],
+ "Q21B": [
+  "control",
+  2
+ ],
+ "Q21C": [
+  "swapped pairing",
+  0
+ ],
+ "Q24A": [
+  "wrong tag",
+  0
+ ],
+ "Q24B": [
+  "control",
+  2
+ ],
+ "Q24C": [
+  "wrong calculation",
+  0
+ ]
+}

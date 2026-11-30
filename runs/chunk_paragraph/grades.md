@@ -4,20 +4,20 @@ Score = points / (2 x questions); 0 wrong, 1 correct but incomplete, 2 correct a
 
 | Group | Score |
 |---|---|
-| all | 60.0% (n=35) |
+| all | 58.6% (n=35) |
 | text-involving | 53.6% (n=28) |
 | source: text-only | 50.0% (n=21) |
-| source: table-only | 85.7% (n=7) |
+| source: table-only | 78.6% (n=7) |
 | source: text+table | 64.3% (n=7) |
 | type: conceptual | 50.0% (n=6) |
 | type: cross-paper | 38.9% (n=9) |
 | type: cross-source | 64.3% (n=7) |
 | type: factual | 75.0% (n=4) |
 | type: insufficient-evidence | 50.0% (n=2) |
-| type: tabular | 85.7% (n=7) |
+| type: tabular | 78.6% (n=7) |
 
-Distribution: 2 x 9, 1 x 24, 0 x 2.
-Failure modes (score below 2): partial_retrieval 13, generation_error 6, retrieval_miss 5, sql_error 2
+Distribution: 2 x 8, 1 x 25, 0 x 2.
+Failure modes (score below 2): partial_retrieval 13, generation_error 7, retrieval_miss 5, sql_error 2
 
 | ID | Source | Score | Failure mode | Missing / wrong / citation issues |
 |---|---|---|---|---|
@@ -40,7 +40,7 @@ Failure modes (score below 2): partial_retrieval 13, generation_error 6, retriev
 | Q20 | text-only | 1 | partial_retrieval | Agent-based approaches appear only as a future direction the authors encourage; no agent results reported; Evaluated systems are single-pass LMs given BM25/oracle files (e.g. Claude 2 4.8% with oracle |
 | Q21 | table-only | 2 | none |  |
 | Q23 | table-only | 2 | none |  |
-| Q24 | table-only | 2 | none |  |
+| Q24 | table-only | 1 | generation_error | Says a3_in1k has the lowest mean top-1 of the five tags; its mean (75.94) is fourth of five, and tv_in1k is lowest (74.99) |
 | Q25 | table-only | 1 | sql_error | Spurious extra 50->101 row (0.764 gain / 3.48 GMACs = 0.2195); Spurious extra 34->50 row (4.310 gain / 0.68 GMACs = 6.338) |
 | Q27 | table-only | 2 | none |  |
 | Q29 | table-only | 1 | sql_error | Identity of the best rows (mobilenetv4_conv_medium...384, tiny_vit_21m_512, eva02_large_patch14_448); Parameter counts / ~31x fewer parameters for the under-10M model vs the overall best; Says the lar |
