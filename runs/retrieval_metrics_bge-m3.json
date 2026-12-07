@@ -1,0 +1,2552 @@
+{
+ "token K=1": {
+  "Q01": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q02": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q04": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q06": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q07": {
+   "pages": 0.2,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q08": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q09": {
+   "pages": 0.14285714285714285,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q11": {
+   "pages": 0.16666666666666666,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q12": {
+   "pages": 0.1111111111111111,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q13": {
+   "pages": 0.0,
+   "papers": 0.5,
+   "mrr": 0,
+   "tokens": 700
+  },
+  "Q14": {
+   "pages": 0.1,
+   "papers": 0.25,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q15": {
+   "pages": 0.0,
+   "papers": 0.5,
+   "mrr": 0,
+   "tokens": 700
+  },
+  "Q16": {
+   "pages": 0.2,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 701
+  },
+  "Q17": {
+   "pages": 0.0,
+   "papers": 0.5,
+   "mrr": 0,
+   "tokens": 700
+  },
+  "Q18": {
+   "pages": 0.3333333333333333,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q20": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 700
+  },
+  "Q31": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 700
+  },
+  "Q32": {
+   "pages": 0.3333333333333333,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q34": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 700
+  },
+  "Q35": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q37": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q39": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 700
+  },
+  "Q40": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 700
+  },
+  "Q42": {
+   "pages": 0.3333333333333333,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q43": {
+   "pages": 0.0,
+   "papers": 0.3333333333333333,
+   "mrr": 0,
+   "tokens": 700
+  },
+  "Q44": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 700
+  },
+  "Q45": {
+   "pages": 0.0,
+   "papers": 0.5,
+   "mrr": 0,
+   "tokens": 701
+  }
+ },
+ "token K=3": {
+  "Q01": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q02": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q04": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q06": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q07": {
+   "pages": 0.8,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q08": {
+   "pages": 0.75,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q09": {
+   "pages": 0.2857142857142857,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q11": {
+   "pages": 0.16666666666666666,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q12": {
+   "pages": 0.3333333333333333,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q13": {
+   "pages": 0.3333333333333333,
+   "papers": 0.5,
+   "mrr": 0.3333333333333333,
+   "tokens": 2100
+  },
+  "Q14": {
+   "pages": 0.2,
+   "papers": 0.25,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q15": {
+   "pages": 0.14285714285714285,
+   "papers": 0.5,
+   "mrr": 0.5,
+   "tokens": 2100
+  },
+  "Q16": {
+   "pages": 0.4,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 2101
+  },
+  "Q17": {
+   "pages": 0.0,
+   "papers": 0.5,
+   "mrr": 0,
+   "tokens": 2100
+  },
+  "Q18": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2101
+  },
+  "Q20": {
+   "pages": 0.25,
+   "papers": 1.0,
+   "mrr": 0.3333333333333333,
+   "tokens": 2100
+  },
+  "Q31": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 2100
+  },
+  "Q32": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q34": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 2100
+  },
+  "Q35": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q37": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q39": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 2100
+  },
+  "Q40": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 2100
+  },
+  "Q42": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q43": {
+   "pages": 0.0,
+   "papers": 0.6666666666666666,
+   "mrr": 0,
+   "tokens": 2100
+  },
+  "Q44": {
+   "pages": 0.75,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2100
+  },
+  "Q45": {
+   "pages": 0.6666666666666666,
+   "papers": 0.5,
+   "mrr": 0.5,
+   "tokens": 2101
+  }
+ },
+ "token K=5": {
+  "Q01": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q02": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q04": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q06": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q07": {
+   "pages": 0.8,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q08": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q09": {
+   "pages": 0.5714285714285714,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q11": {
+   "pages": 0.3333333333333333,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 3501
+  },
+  "Q12": {
+   "pages": 0.4444444444444444,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q13": {
+   "pages": 0.3333333333333333,
+   "papers": 0.5,
+   "mrr": 0.3333333333333333,
+   "tokens": 3500
+  },
+  "Q14": {
+   "pages": 0.3,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q15": {
+   "pages": 0.14285714285714285,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 3500
+  },
+  "Q16": {
+   "pages": 0.4,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 3501
+  },
+  "Q17": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 3500
+  },
+  "Q18": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3501
+  },
+  "Q20": {
+   "pages": 0.75,
+   "papers": 1.0,
+   "mrr": 0.3333333333333333,
+   "tokens": 3500
+  },
+  "Q31": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 3500
+  },
+  "Q32": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q34": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 3500
+  },
+  "Q35": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q37": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q39": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 3500
+  },
+  "Q40": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 3500
+  },
+  "Q42": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q43": {
+   "pages": 0.0,
+   "papers": 0.6666666666666666,
+   "mrr": 0,
+   "tokens": 3500
+  },
+  "Q44": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q45": {
+   "pages": 0.6666666666666666,
+   "papers": 0.5,
+   "mrr": 0.5,
+   "tokens": 3501
+  }
+ },
+ "token K=10": {
+  "Q01": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7000
+  },
+  "Q02": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7000
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 6946
+  },
+  "Q04": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7000
+  },
+  "Q06": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7000
+  },
+  "Q07": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7000
+  },
+  "Q08": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7000
+  },
+  "Q09": {
+   "pages": 0.8571428571428571,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7001
+  },
+  "Q11": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7001
+  },
+  "Q12": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 6946
+  },
+  "Q13": {
+   "pages": 0.8333333333333334,
+   "papers": 1.0,
+   "mrr": 0.3333333333333333,
+   "tokens": 7000
+  },
+  "Q14": {
+   "pages": 0.4,
+   "papers": 0.75,
+   "mrr": 1.0,
+   "tokens": 7000
+  },
+  "Q15": {
+   "pages": 0.42857142857142855,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 7000
+  },
+  "Q16": {
+   "pages": 0.8,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 7001
+  },
+  "Q17": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 0.16666666666666666,
+   "tokens": 7001
+  },
+  "Q18": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7001
+  },
+  "Q20": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.3333333333333333,
+   "tokens": 7000
+  },
+  "Q31": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.16666666666666666,
+   "tokens": 7001
+  },
+  "Q32": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7000
+  },
+  "Q34": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 6645
+  },
+  "Q35": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7000
+  },
+  "Q37": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7000
+  },
+  "Q39": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 6998
+  },
+  "Q40": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 7000
+  },
+  "Q42": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7000
+  },
+  "Q43": {
+   "pages": 0.16666666666666666,
+   "papers": 0.6666666666666666,
+   "mrr": 0.14285714285714285,
+   "tokens": 7000
+  },
+  "Q44": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7000
+  },
+  "Q45": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 7001
+  }
+ },
+ "token K=20": {
+  "Q01": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 13998
+  },
+  "Q02": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 13998
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 13946
+  },
+  "Q04": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 13494
+  },
+  "Q06": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 14000
+  },
+  "Q07": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 14001
+  },
+  "Q08": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 14000
+  },
+  "Q09": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 14001
+  },
+  "Q11": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 14001
+  },
+  "Q12": {
+   "pages": 0.7777777777777778,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 13946
+  },
+  "Q13": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.3333333333333333,
+   "tokens": 14001
+  },
+  "Q14": {
+   "pages": 0.6,
+   "papers": 0.75,
+   "mrr": 1.0,
+   "tokens": 14001
+  },
+  "Q15": {
+   "pages": 0.7142857142857143,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 14000
+  },
+  "Q16": {
+   "pages": 0.8,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 13706
+  },
+  "Q17": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.16666666666666666,
+   "tokens": 14001
+  },
+  "Q18": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 14001
+  },
+  "Q20": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.3333333333333333,
+   "tokens": 14000
+  },
+  "Q31": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.16666666666666666,
+   "tokens": 14001
+  },
+  "Q32": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 13998
+  },
+  "Q34": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 0.07142857142857142,
+   "tokens": 13643
+  },
+  "Q35": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 13645
+  },
+  "Q37": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 14000
+  },
+  "Q39": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 13998
+  },
+  "Q40": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 14000
+  },
+  "Q42": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 14000
+  },
+  "Q43": {
+   "pages": 0.3333333333333333,
+   "papers": 1.0,
+   "mrr": 0.14285714285714285,
+   "tokens": 14001
+  },
+  "Q44": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 14001
+  },
+  "Q45": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 13999
+  }
+ },
+ "paragraph K=1": {
+  "Q01": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 113
+  },
+  "Q02": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 243
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 169
+  },
+  "Q04": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 115
+  },
+  "Q06": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 62
+  },
+  "Q07": {
+   "pages": 0.2,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 270
+  },
+  "Q08": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 317
+  },
+  "Q09": {
+   "pages": 0.14285714285714285,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 247
+  },
+  "Q11": {
+   "pages": 0.0,
+   "papers": 0.5,
+   "mrr": 0,
+   "tokens": 204
+  },
+  "Q12": {
+   "pages": 0.1111111111111111,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 126
+  },
+  "Q13": {
+   "pages": 0.16666666666666666,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 173
+  },
+  "Q14": {
+   "pages": 0.0,
+   "papers": 0.25,
+   "mrr": 0,
+   "tokens": 61
+  },
+  "Q15": {
+   "pages": 0.14285714285714285,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 128
+  },
+  "Q16": {
+   "pages": 0.0,
+   "papers": 0.5,
+   "mrr": 0,
+   "tokens": 121
+  },
+  "Q17": {
+   "pages": 0.0,
+   "papers": 0.5,
+   "mrr": 0,
+   "tokens": 109
+  },
+  "Q18": {
+   "pages": 0.3333333333333333,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 111
+  },
+  "Q20": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 200
+  },
+  "Q31": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 129
+  },
+  "Q32": {
+   "pages": 0.3333333333333333,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 128
+  },
+  "Q34": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 141
+  },
+  "Q35": {
+   "pages": 0.3333333333333333,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 131
+  },
+  "Q37": {
+   "pages": 0.3333333333333333,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 156
+  },
+  "Q39": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 306
+  },
+  "Q40": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 128
+  },
+  "Q42": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 133
+  },
+  "Q43": {
+   "pages": 0.0,
+   "papers": 0.3333333333333333,
+   "mrr": 0,
+   "tokens": 129
+  },
+  "Q44": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 94
+  },
+  "Q45": {
+   "pages": 0.0,
+   "papers": 0.5,
+   "mrr": 0,
+   "tokens": 243
+  }
+ },
+ "paragraph K=3": {
+  "Q01": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 357
+  },
+  "Q02": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 596
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 412
+  },
+  "Q04": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 306
+  },
+  "Q06": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 212
+  },
+  "Q07": {
+   "pages": 0.6,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 457
+  },
+  "Q08": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 667
+  },
+  "Q09": {
+   "pages": 0.2857142857142857,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 615
+  },
+  "Q11": {
+   "pages": 0.0,
+   "papers": 0.5,
+   "mrr": 0,
+   "tokens": 493
+  },
+  "Q12": {
+   "pages": 0.3333333333333333,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 571
+  },
+  "Q13": {
+   "pages": 0.16666666666666666,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 586
+  },
+  "Q14": {
+   "pages": 0.0,
+   "papers": 0.25,
+   "mrr": 0,
+   "tokens": 387
+  },
+  "Q15": {
+   "pages": 0.14285714285714285,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 362
+  },
+  "Q16": {
+   "pages": 0.2,
+   "papers": 0.5,
+   "mrr": 0.5,
+   "tokens": 602
+  },
+  "Q17": {
+   "pages": 0.0,
+   "papers": 0.5,
+   "mrr": 0,
+   "tokens": 436
+  },
+  "Q18": {
+   "pages": 0.3333333333333333,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 374
+  },
+  "Q20": {
+   "pages": 0.25,
+   "papers": 1.0,
+   "mrr": 0.3333333333333333,
+   "tokens": 391
+  },
+  "Q31": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 536
+  },
+  "Q32": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 301
+  },
+  "Q34": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 495
+  },
+  "Q35": {
+   "pages": 0.3333333333333333,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 415
+  },
+  "Q37": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 422
+  },
+  "Q39": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 555
+  },
+  "Q40": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 497
+  },
+  "Q42": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 433
+  },
+  "Q43": {
+   "pages": 0.0,
+   "papers": 0.6666666666666666,
+   "mrr": 0,
+   "tokens": 454
+  },
+  "Q44": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 290
+  },
+  "Q45": {
+   "pages": 0.3333333333333333,
+   "papers": 0.5,
+   "mrr": 0.5,
+   "tokens": 478
+  }
+ },
+ "paragraph K=5": {
+  "Q01": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 610
+  },
+  "Q02": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 875
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 705
+  },
+  "Q04": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 668
+  },
+  "Q06": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 397
+  },
+  "Q07": {
+   "pages": 0.8,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 714
+  },
+  "Q08": {
+   "pages": 0.75,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 894
+  },
+  "Q09": {
+   "pages": 0.42857142857142855,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 772
+  },
+  "Q11": {
+   "pages": 0.0,
+   "papers": 0.5,
+   "mrr": 0,
+   "tokens": 763
+  },
+  "Q12": {
+   "pages": 0.5555555555555556,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 752
+  },
+  "Q13": {
+   "pages": 0.3333333333333333,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 947
+  },
+  "Q14": {
+   "pages": 0.0,
+   "papers": 0.5,
+   "mrr": 0,
+   "tokens": 723
+  },
+  "Q15": {
+   "pages": 0.2857142857142857,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 730
+  },
+  "Q16": {
+   "pages": 0.2,
+   "papers": 0.5,
+   "mrr": 0.5,
+   "tokens": 944
+  },
+  "Q17": {
+   "pages": 0.0,
+   "papers": 0.5,
+   "mrr": 0,
+   "tokens": 650
+  },
+  "Q18": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 728
+  },
+  "Q20": {
+   "pages": 0.25,
+   "papers": 1.0,
+   "mrr": 0.3333333333333333,
+   "tokens": 938
+  },
+  "Q31": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 943
+  },
+  "Q32": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 516
+  },
+  "Q34": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 865
+  },
+  "Q35": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 874
+  },
+  "Q37": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 891
+  },
+  "Q39": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 860
+  },
+  "Q40": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 837
+  },
+  "Q42": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 820
+  },
+  "Q43": {
+   "pages": 0.0,
+   "papers": 0.6666666666666666,
+   "mrr": 0,
+   "tokens": 767
+  },
+  "Q44": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 0.25,
+   "tokens": 580
+  },
+  "Q45": {
+   "pages": 0.3333333333333333,
+   "papers": 0.5,
+   "mrr": 0.5,
+   "tokens": 854
+  }
+ },
+ "paragraph K=10": {
+  "Q01": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 1303
+  },
+  "Q02": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 1519
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 1291
+  },
+  "Q04": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 1431
+  },
+  "Q06": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 1296
+  },
+  "Q07": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 1934
+  },
+  "Q08": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 1596
+  },
+  "Q09": {
+   "pages": 0.5714285714285714,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 1390
+  },
+  "Q11": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 0.14285714285714285,
+   "tokens": 1574
+  },
+  "Q12": {
+   "pages": 0.5555555555555556,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 1589
+  },
+  "Q13": {
+   "pages": 0.3333333333333333,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 1752
+  },
+  "Q14": {
+   "pages": 0.1,
+   "papers": 0.75,
+   "mrr": 0.14285714285714285,
+   "tokens": 1509
+  },
+  "Q15": {
+   "pages": 0.42857142857142855,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 1582
+  },
+  "Q16": {
+   "pages": 0.2,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 1979
+  },
+  "Q17": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 0.14285714285714285,
+   "tokens": 1285
+  },
+  "Q18": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 1496
+  },
+  "Q20": {
+   "pages": 0.25,
+   "papers": 1.0,
+   "mrr": 0.3333333333333333,
+   "tokens": 1627
+  },
+  "Q31": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 1629
+  },
+  "Q32": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 1137
+  },
+  "Q34": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 1585
+  },
+  "Q35": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 1561
+  },
+  "Q37": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 1476
+  },
+  "Q39": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 1538
+  },
+  "Q40": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 1398
+  },
+  "Q42": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 1689
+  },
+  "Q43": {
+   "pages": 0.16666666666666666,
+   "papers": 0.6666666666666666,
+   "mrr": 0.14285714285714285,
+   "tokens": 1542
+  },
+  "Q44": {
+   "pages": 0.75,
+   "papers": 1.0,
+   "mrr": 0.25,
+   "tokens": 1229
+  },
+  "Q45": {
+   "pages": 0.3333333333333333,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 1468
+  }
+ },
+ "paragraph K=20": {
+  "Q01": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2866
+  },
+  "Q02": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2707
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3121
+  },
+  "Q04": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 2334
+  },
+  "Q06": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2768
+  },
+  "Q07": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3484
+  },
+  "Q08": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 2975
+  },
+  "Q09": {
+   "pages": 0.8571428571428571,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2724
+  },
+  "Q11": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 0.14285714285714285,
+   "tokens": 3078
+  },
+  "Q12": {
+   "pages": 0.5555555555555556,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3091
+  },
+  "Q13": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3383
+  },
+  "Q14": {
+   "pages": 0.2,
+   "papers": 0.75,
+   "mrr": 0.14285714285714285,
+   "tokens": 3029
+  },
+  "Q15": {
+   "pages": 0.5714285714285714,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3135
+  },
+  "Q16": {
+   "pages": 0.4,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 3447
+  },
+  "Q17": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 0.14285714285714285,
+   "tokens": 2558
+  },
+  "Q18": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3123
+  },
+  "Q20": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 0.3333333333333333,
+   "tokens": 2787
+  },
+  "Q31": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3042
+  },
+  "Q32": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2624
+  },
+  "Q34": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 3455
+  },
+  "Q35": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2882
+  },
+  "Q37": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2813
+  },
+  "Q39": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3234
+  },
+  "Q40": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 2701
+  },
+  "Q42": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 3047
+  },
+  "Q43": {
+   "pages": 0.3333333333333333,
+   "papers": 0.6666666666666666,
+   "mrr": 0.14285714285714285,
+   "tokens": 2794
+  },
+  "Q44": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.25,
+   "tokens": 2811
+  },
+  "Q45": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 3147
+  }
+ },
+ "paper N=1": {
+  "Q01": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 16686
+  },
+  "Q02": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 10419
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 19314
+  },
+  "Q04": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 23734
+  },
+  "Q06": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 9808
+  },
+  "Q07": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 30248
+  },
+  "Q08": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 11717
+  },
+  "Q09": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 22353
+  },
+  "Q11": {
+   "pages": 0.5,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 9808
+  },
+  "Q12": {
+   "pages": 0.6666666666666666,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 19314
+  },
+  "Q13": {
+   "pages": 0.5,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 30248
+  },
+  "Q14": {
+   "pages": 0.3,
+   "papers": 0.25,
+   "mrr": 1.0,
+   "tokens": 22353
+  },
+  "Q15": {
+   "pages": 0.5714285714285714,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 30248
+  },
+  "Q16": {
+   "pages": 0.8,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 19101
+  },
+  "Q17": {
+   "pages": 0.5,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 23734
+  },
+  "Q18": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 7604
+  },
+  "Q20": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 41850
+  },
+  "Q31": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 18262
+  },
+  "Q32": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 16686
+  },
+  "Q34": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 16601
+  },
+  "Q35": {
+   "pages": 0.0,
+   "papers": 0.0,
+   "mrr": 0,
+   "tokens": 16686
+  },
+  "Q37": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 18262
+  },
+  "Q39": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 30248
+  },
+  "Q40": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 16686
+  },
+  "Q42": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 19393
+  },
+  "Q43": {
+   "pages": 0.3333333333333333,
+   "papers": 0.3333333333333333,
+   "mrr": 1.0,
+   "tokens": 41850
+  },
+  "Q44": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 41850
+  },
+  "Q45": {
+   "pages": 0.3333333333333333,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 11717
+  }
+ },
+ "paper N=2": {
+  "Q01": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 34948
+  },
+  "Q02": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 40667
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 35915
+  },
+  "Q04": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 43127
+  },
+  "Q06": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 28070
+  },
+  "Q07": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 40056
+  },
+  "Q08": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 29979
+  },
+  "Q09": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 34070
+  },
+  "Q11": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 28070
+  },
+  "Q12": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 35915
+  },
+  "Q13": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 37852
+  },
+  "Q14": {
+   "pages": 0.6,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 52601
+  },
+  "Q15": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 40667
+  },
+  "Q16": {
+   "pages": 0.8,
+   "papers": 0.5,
+   "mrr": 1.0,
+   "tokens": 35787
+  },
+  "Q17": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 53302
+  },
+  "Q18": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 24290
+  },
+  "Q20": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 71418
+  },
+  "Q31": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 28070
+  },
+  "Q32": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 46934
+  },
+  "Q34": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 46849
+  },
+  "Q35": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 34948
+  },
+  "Q37": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 48510
+  },
+  "Q39": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 46934
+  },
+  "Q40": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 34948
+  },
+  "Q42": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 26997
+  },
+  "Q43": {
+   "pages": 0.6666666666666666,
+   "papers": 0.6666666666666666,
+   "mrr": 1.0,
+   "tokens": 71418
+  },
+  "Q44": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 60951
+  },
+  "Q45": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 41965
+  }
+ },
+ "paper N=3": {
+  "Q01": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 65196
+  },
+  "Q02": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 57353
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 55308
+  },
+  "Q04": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 72695
+  },
+  "Q06": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 44756
+  },
+  "Q07": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 56657
+  },
+  "Q08": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 37583
+  },
+  "Q09": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 41674
+  },
+  "Q11": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 50423
+  },
+  "Q12": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 58268
+  },
+  "Q13": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 49569
+  },
+  "Q14": {
+   "pages": 0.8,
+   "papers": 0.75,
+   "mrr": 1.0,
+   "tokens": 70863
+  },
+  "Q15": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 64401
+  },
+  "Q16": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 59521
+  },
+  "Q17": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 95152
+  },
+  "Q18": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 42552
+  },
+  "Q20": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 90811
+  },
+  "Q31": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 39787
+  },
+  "Q32": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 65196
+  },
+  "Q34": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 63535
+  },
+  "Q35": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 54262
+  },
+  "Q37": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 65196
+  },
+  "Q39": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 70668
+  },
+  "Q40": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 65196
+  },
+  "Q42": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 50731
+  },
+  "Q43": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 90811
+  },
+  "Q44": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 84685
+  },
+  "Q45": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 65699
+  }
+ },
+ "paper N=5": {
+  "Q01": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 89401
+  },
+  "Q02": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 100188
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 119511
+  },
+  "Q04": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 96985
+  },
+  "Q06": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 74713
+  },
+  "Q07": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 82523
+  },
+  "Q08": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 84432
+  },
+  "Q09": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 83670
+  },
+  "Q11": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 78741
+  },
+  "Q12": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 106778
+  },
+  "Q13": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 76063
+  },
+  "Q14": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 97357
+  },
+  "Q15": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 105016
+  },
+  "Q16": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 108031
+  },
+  "Q17": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 124964
+  },
+  "Q18": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 64077
+  },
+  "Q20": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 129226
+  },
+  "Q31": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 75702
+  },
+  "Q32": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 96014
+  },
+  "Q34": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 90453
+  },
+  "Q35": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 92114
+  },
+  "Q37": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 94105
+  },
+  "Q39": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 108244
+  },
+  "Q40": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 96227
+  },
+  "Q42": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 98561
+  },
+  "Q43": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 133646
+  },
+  "Q44": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 108890
+  },
+  "Q45": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 91565
+  }
+ },
+ "paragraph budget": {
+  "Q01": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3490
+  },
+  "Q02": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3472
+  },
+  "Q03": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3485
+  },
+  "Q04": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 3293
+  },
+  "Q06": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3666
+  },
+  "Q07": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3484
+  },
+  "Q08": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 3609
+  },
+  "Q09": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3540
+  },
+  "Q11": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 0.14285714285714285,
+   "tokens": 3533
+  },
+  "Q12": {
+   "pages": 0.5555555555555556,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3461
+  },
+  "Q13": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3633
+  },
+  "Q14": {
+   "pages": 0.2,
+   "papers": 0.75,
+   "mrr": 0.14285714285714285,
+   "tokens": 3593
+  },
+  "Q15": {
+   "pages": 0.5714285714285714,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3551
+  },
+  "Q16": {
+   "pages": 0.4,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 3527
+  },
+  "Q17": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.14285714285714285,
+   "tokens": 3477
+  },
+  "Q18": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3517
+  },
+  "Q20": {
+   "pages": 0.75,
+   "papers": 1.0,
+   "mrr": 0.3333333333333333,
+   "tokens": 3652
+  },
+  "Q31": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q32": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3467
+  },
+  "Q34": {
+   "pages": 0.0,
+   "papers": 1.0,
+   "mrr": 0,
+   "tokens": 3547
+  },
+  "Q35": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3566
+  },
+  "Q37": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3563
+  },
+  "Q39": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3500
+  },
+  "Q40": {
+   "pages": 0.5,
+   "papers": 1.0,
+   "mrr": 1.0,
+   "tokens": 3537
+  },
+  "Q42": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 3670
+  },
+  "Q43": {
+   "pages": 0.3333333333333333,
+   "papers": 0.6666666666666666,
+   "mrr": 0.14285714285714285,
+   "tokens": 3495
+  },
+  "Q44": {
+   "pages": 1.0,
+   "papers": 1.0,
+   "mrr": 0.25,
+   "tokens": 3685
+  },
+  "Q45": {
+   "pages": 0.6666666666666666,
+   "papers": 1.0,
+   "mrr": 0.5,
+   "tokens": 3565
+  }
+ }
+}

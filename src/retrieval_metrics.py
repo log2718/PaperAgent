@@ -19,7 +19,7 @@ from transformers import AutoTokenizer
 from answer import MATCHED_BUDGET_TOKENS
 from evaluate import gold_pages, load_sheet
 from ingest import EMBED_MODEL, ROOT, n_tokens
-from retrieve import search_budget, search_papers
+from retrieve import EMBEDDER, EMBEDDERS, _suffix, search_budget, search_papers
 
 SWEEPS = {"token": (1, 3, 5, 10, 20), "paragraph": (1, 3, 5, 10, 20), "paper": (1, 2, 3, 5)}
 DEFAULT = [("token", 5), ("paragraph", 5), ("paragraph budget", None), ("paper", 3), ("no_embedding", None)]
@@ -56,7 +56,7 @@ def main():
         hits = search_budget(text, MATCHED_BUDGET_TOKENS, "paragraph")
         res[("paragraph budget", None)][i] = score(hits, gold[i], req[i], sum(size(h) for h in hits))
     path = ROOT / "runs" / "no_embedding" / "results.jsonl"
-    if path.exists():
+    if path.exists() and not _suffix:                        # the router does not use embeddings: logged once, in the nomic table
         for r in map(json.loads, open(path, encoding="utf-8")):
             if r["question_id"] in req and "router" in r:
                 hits = [{"paper": h["paper"], "page_start": int(h["pages"].partition("-")[0]),
@@ -65,7 +65,7 @@ def main():
 
     mean = lambda xs: statistics.mean(xs) if xs else float("nan")
     name = lambda c, k: f"{c} K={k}" if c in ("token", "paragraph") else f"{c} N={k}" if c == "paper" else c
-    lines = ["# Retrieval-only metrics", "", f"{len(qs)} text-involving development questions. Gold evidence = the workbook's (paper, page) pairs. "
+    lines = [f"# Retrieval-only metrics{f' with {EMBEDDER} ({EMBEDDERS[EMBEDDER]['model']})' if _suffix else ''}", "", f"{len(qs)} text-involving development questions. Gold evidence = the workbook's (paper, page) pairs. "
              "A whole paper covers all its pages, so for paper-level configurations 'gold pages covered' equals the share of gold pairs whose paper was retrieved. "
              "`no_embedding` uses the router's logged choices.", "",
              "| Configuration | Questions | Gold pages covered | Papers retrieved | MRR | Mean context tokens |", "|---|---|---|---|---|---|"]
@@ -88,10 +88,10 @@ def main():
     never = [q["question_id"] for q in qs if all(res[d].get(q["question_id"], {"pages": 0})["pages"] == 0 for d in present)]
     lines += ["", "Questions with no gold page retrieved under every default configuration: " + (", ".join(never) or "none") + "."]
     out = ROOT / "runs"
-    (out / "retrieval_metrics.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    (out / "retrieval_metrics.json").write_text(json.dumps({name(c, k): per for (c, k), per in res.items()}, indent=1))
+    (out / f"retrieval_metrics{_suffix}.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (out / f"retrieval_metrics{_suffix}.json").write_text(json.dumps({name(c, k): per for (c, k), per in res.items()}, indent=1))
     print("\n".join(lines[:4 + len(res) + 2]))
-    print(f"-> {out / 'retrieval_metrics.md'}")
+    print(f"-> {out / f'retrieval_metrics{_suffix}.md'}")
 
 
 if __name__ == "__main__":
