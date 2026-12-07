@@ -9,6 +9,7 @@
     search_budget("...", budget_tokens=3300, mode="paragraph")              # top paragraphs until the budget is reached
 """
 import json
+import os
 import sys
 import time
 from functools import lru_cache
@@ -20,10 +21,22 @@ import faiss  # keep this import after torch/sentence_transformers: the reverse 
 from ingest import EMBED_MODEL, data_dir
 
 
+# Embedding models. nomic is the baseline; the others are chosen with the EMBEDDER environment variable and keep their own
+# index files (index_<name>.faiss, stats_<name>.json) next to the same chunks, so the baseline files are never touched.
+EMBEDDERS = {
+    "nomic": {"model": EMBED_MODEL, "doc": "search_document: ", "query": "search_query: "},
+    "bge-m3": {"model": "BAAI/bge-m3", "doc": "", "query": ""},
+    "qwen3": {"model": "Qwen/Qwen3-Embedding-0.6B", "doc": "",
+              "query": "Instruct: Given a question about a machine learning paper, retrieve the passages that answer it\nQuery: "},
+}
+EMBEDDER = os.environ.get("EMBEDDER", "nomic")
+_suffix = "" if EMBEDDER == "nomic" else f"_{EMBEDDER}"
+
+
 @lru_cache(maxsize=1)
 def _model():
-    model = SentenceTransformer(EMBED_MODEL, trust_remote_code=True)
-    model.max_seq_length = 1024                      # chunks are at most ~700 tokens
+    model = SentenceTransformer(EMBEDDERS[EMBEDDER]["model"], trust_remote_code=True)
+    model.max_seq_length = 1024                      # chunks are at most ~700 nomic tokens
     return model
 
 
@@ -32,8 +45,8 @@ def _chunks(d):
     return [json.loads(line) for line in open(d / "chunks.jsonl", encoding="utf-8")]
 
 
-def _embed(texts, prefix):
-    # nomic-embed expects a task prefix on every input
+def _embed(texts, kind):
+    prefix = EMBEDDERS[EMBEDDER][kind]               # nomic expects a task prefix on every input; bge-m3 takes none
     return _model().encode([prefix + t for t in texts], batch_size=8, normalize_embeddings=True,
                            show_progress_bar=len(texts) > 50).astype("float32")
 
@@ -41,21 +54,21 @@ def _embed(texts, prefix):
 def build_index(d):
     start = time.perf_counter()
     chunks = _chunks(d)
-    vectors = _embed([c.get("embed_text", c["text"]) for c in chunks], "search_document: ")
+    vectors = _embed([c.get("embed_text", c["text"]) for c in chunks], "doc")
     index = faiss.IndexFlatIP(vectors.shape[1])      # exact inner product = cosine (vectors are normalized)
     index.add(vectors)
-    faiss.write_index(index, str(d / "index.faiss"))
+    faiss.write_index(index, str(d / f"index{_suffix}.faiss"))
     seconds = round(time.perf_counter() - start, 1)
-    stats_file = d / "stats.json"
+    stats_file = d / f"stats{_suffix}.json"
     stats = json.loads(stats_file.read_text()) if stats_file.exists() else {}
-    stats.update(index_seconds=seconds, index_bytes=(d / "index.faiss").stat().st_size, embed_model=EMBED_MODEL)
+    stats.update(index_seconds=seconds, index_bytes=(d / f"index{_suffix}.faiss").stat().st_size, embed_model=EMBEDDERS[EMBEDDER]["model"])
     stats_file.write_text(json.dumps(stats, indent=1))
-    print(f"indexed {index.ntotal} chunks, dim {vectors.shape[1]}, {seconds} s -> {d / 'index.faiss'}")
+    print(f"indexed {index.ntotal} chunks, dim {vectors.shape[1]}, {seconds} s -> {d / f'index{_suffix}.faiss'}")
 
 
 @lru_cache(maxsize=None)
 def _index(d):
-    return faiss.read_index(str(d / "index.faiss"))
+    return faiss.read_index(str(d / f"index{_suffix}.faiss"))
 
 
 def load_chunks(mode: str = "token"):
@@ -71,7 +84,7 @@ def as_hit(c, score=None):
 
 @lru_cache(maxsize=256)
 def _query_vector(query):
-    return _embed([query], "search_query: ")        # one embedding per distinct query, shared by every search
+    return _embed([query], "query")        # one embedding per distinct query, shared by every search
 
 
 def search_papers(query: str, k: int = 5, mode: str = "token"):

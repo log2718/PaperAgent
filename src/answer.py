@@ -15,15 +15,17 @@ import tempfile
 import time
 
 from ingest import CONFIG_MODE, ROOT
-from retrieve import as_hit, load_chunks, search_budget, search_papers
+from retrieve import EMBEDDER, as_hit, load_chunks, search_budget, search_papers
 from sql_tool import as_text, query_timm
 
 LLM_MODEL = "sonnet"                 # Claude Code CLI model alias
 K = 5                                # passages retrieved per question
+K_LARGE = 20                         # token_k20: same chunks and index, four times the passages
 SQL_ATTEMPTS = 2                     # one retry if the query errors
 
 # Retrieval configurations (what the model is shown); everything else is identical across them.
 #   token              ~700-token chunks, top K                          (the baseline)
+#   token_k20          the same chunks, top K_LARGE: tests whether more text, not whole papers, explains the gain
 #   paragraph          paragraph chunks, top K
 #   paragraph_matched  paragraph chunks in rank order until MATCHED_BUDGET_TOKENS (the baseline's mean retrieved size)
 #   paper              the PAPERS_N most similar whole papers (title + abstract vector)
@@ -130,6 +132,8 @@ def get_context(question, config):
     """Passages for a question under a retrieval configuration; returns (hits, extra fields for the log)."""
     if config == "token":
         return search_papers(question, K), {}
+    if config == "token_k20":
+        return search_papers(question, K_LARGE), {}
     if config == "paragraph":
         return search_papers(question, K, "paragraph"), {}
     if config == "paragraph_matched":
@@ -182,7 +186,7 @@ def answer_question(q: dict, config: str = "token") -> dict:
     answer = llm(prompt, ANSWER_SYSTEM)                        # before the usage is read below
 
     return {
-        "question_id": q["question_id"], "question": q["question"], "source_type": kind, "config": config,
+        "question_id": q["question_id"], "question": q["question"], "source_type": kind, "config": config, "embedder": EMBEDDER,
         "retrieved": retrieved, **extra,
         "sql_attempts": attempts,
         "answer": answer,

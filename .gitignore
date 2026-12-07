@@ -16,7 +16,10 @@ __pycache__/
 data/index.faiss
 data/embeddings.npy
 data/*/index.faiss
+data/index_*.faiss
+data/*/index_*.faiss
 data/_tmp*/
+data/distractors/
 
 # source PDFs live outside the repo (~/Desktop/ML/Papers/)
 *.pdf

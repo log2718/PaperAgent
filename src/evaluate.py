@@ -86,8 +86,11 @@ def cost(args):
         tokens_in = u("input_tokens") + u("cache_creation_tokens") + u("cache_read_tokens")
         lat = sum(r["latency_s"] for r in recs)
         cfg = recs[0].get("config", "token")
-        sp = data_dir(CONFIG_MODE[cfg]) / "stats.json"
+        emb = recs[0].get("embedder", "nomic")
+        sp = data_dir(CONFIG_MODE[cfg]) / ("stats.json" if emb == "nomic" else f"stats_{emb}.json")
         st = json.loads(sp.read_text()) if sp.exists() else {}
+        base = data_dir(CONFIG_MODE[cfg]) / "stats.json"          # chunking is shared by every embedder
+        st = {**(json.loads(base.read_text()) if base.exists() else {}), **st}
         idx = "-" if cfg == "no_embedding" else f"{st.get('index_seconds', '-')}"
         size = "-" if cfg == "no_embedding" or "index_bytes" not in st else f"{st['index_bytes'] / 1e6:.2f} MB"
         lines.append(f"| {d} | {n} | {lat / n:.1f} | {lat / 60:.1f} | {u('calls') / n:.1f} | {tokens_in / n:,.0f} | {u('output_tokens') / n:,.0f} | "

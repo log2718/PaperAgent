@@ -178,7 +178,7 @@ def whole_paper(paper, tok):
 
 MODES = {"token": chunk_paper, "paragraph": chunk_paragraphs, "paper": whole_paper}
 # retrieval configuration (src/answer.py) -> chunk mode, which decides the data directory
-CONFIG_MODE = {"token": "token", "paragraph": "paragraph", "paragraph_matched": "paragraph", "paper": "paper", "no_embedding": "paper"}
+CONFIG_MODE = {"token": "token", "token_k20": "token", "paragraph": "paragraph", "paragraph_matched": "paragraph", "paper": "paper", "no_embedding": "paper"}
 
 
 def main():
