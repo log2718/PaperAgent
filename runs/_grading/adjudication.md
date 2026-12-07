@@ -26,3 +26,23 @@ Summary: of 22 disagreements, Opus scored higher in 13 and Sonnet in 9. The fina
 ## Correction after the grader validation test
 
 The test in `runs/_grading/validation_test/` found one grading error that both graders had missed, so it is not one of the 22 disagreements. The answer shared by `baseline`, `chunk_paragraph`, `chunk_paragraph_matched`, `chunk_paper` and `no_embedding` on Q24 (label B) ends by saying `a3_in1k` has "the lowest mean top-1 of the five tags". Its mean (75.94) is fourth of five, and `tv_in1k` is lowest (74.99). The rubric caps an answer with a wrong peripheral claim at 1, so Q24 B changed from 2 to 1 in `grades_adjudicated.jsonl` (flagged `"adjudicated": true`). `baseline_repeat` answered Q24 without that claim and keeps its 2. This lowers the "All" score of the five runs by 1.4 points and leaves the ordering unchanged.
+
+## Added runs: `token_k20`, `token_bge-m3`, `token_qwen3`
+
+Three runs were added after the first nine-run grading (2026-12-06). `token_k20` takes the top 20 token chunks. `token_bge-m3` and `token_qwen3` are the baseline configuration with bge-m3 and Qwen3-Embedding-0.6B in place of nomic. The grading used the same rubric, two graders and blind packets, with one difference: the packets held only the new answers that differ from every earlier answer to the same question (84 candidates on 28 questions, labels G to I). An identical answer keeps its earlier label and grade. The graders therefore saw three candidates per question and not the earlier six, so scores of the new runs were not calibrated against the earlier answers in the same packet.
+
+Opus (`grades_new.jsonl`) and a fresh Sonnet (`grades_second_new.jsonl`) agreed on 75 of 84 candidates (89.3%, quadratic-weighted kappa 0.833, `agreement_new.md`). Over all 266 candidates the figures are 235 (88.3%) and 0.825. The 9 disagreements were each one point and were settled against the rubric the same way as above. `grades_adjudicated.jsonl` now holds all 266 grades, and the new records are appended unchanged except where the final score follows the second grader.
+
+| Candidate | Opus | Sonnet | Final | Reason |
+|---|---|---|---|---|
+| Q07 I | 1 | 2 | 1 | Lists the target network's +1.6 SimCLR stabilisation as a separate anti-collapse mechanism and says the predictor keeps the regression target non-trivial. The ablation shows the target network alone does not prevent collapse. A wrong peripheral claim caps the score at 1, as for Q07 E. |
+| Q08 G | 1 | 2 | 1 | Omits the ImageNet sigmoid result (BN-x5-Sigmoid 69.8% against Inception never above 1/1000), which the reference lists as evidence. Q08 C was settled the same way. |
+| Q08 H | 1 | 2 | 1 | Same omission as Q08 G. |
+| Q12 I | 1 | 2 | 2 | Gives what each method predicts, both losses, Table 7 with the 500 against 800 epoch caveat, and the normalised pixels. The missing exponential-moving-average detail and the 7% and 5x figures go beyond what the question asks, as in Q01. |
+| Q18 G | 1 | 2 | 2 | Abstains, quotes the paper's "we have not yet shown" sentence, and separates the 4.4% relative ensemble gain with a citation. That is the ensemble result the reference lists, in relative form. Candidates H and I score 2 without the speech result. |
+| Q32 H | 2 | 1 | 2 | Values, differences and the largest gap are exact. It floats projection shortcuts as a cause and says the evidence does not confirm it, which the reference allows (compare Q32 E). The missing multiply-add definition is not asked. |
+| Q34 H | 2 | 1 | 1 | Omits that the MAE encoder processes only the visible patches, which the reference includes in the pre-training task the question asks for. Candidate I includes it. |
+| Q40 H | 1 | 2 | 2 | Names the resnet152.a1h_in1k row for top-1. Q40 D names the same row and scores 2. The page cited for the paper quote is supported by a retrieved passage. |
+| Q40 I | 1 | 2 | 1 | A bullet lists vgg16 as having the highest GMACs, which is wrong, and a later paragraph corrects it. A garbled wrong claim caps the score at 1, as for Q40 A. |
+
+Summary: of 9 disagreements, Sonnet scored higher in 7 and Opus in 2. The final score matches Opus in 5 and Sonnet in 4.

@@ -1,6 +1,7 @@
 """Blind grading helpers for the 0/1/2 rubric in evaluation/grading_rubric.md. No model is called here.
 
     python src/grade.py packet runs/baseline runs/other     # one blind packet per question, all runs side by side
+    python src/grade.py packet runs/new_run --extend runs/_grading/key.json --tag n   # grade only answers not already graded
     python src/grade.py batches --size 8 [--ids Q01 ..] [--prefix s]   # split the packets into batch files and write one grader brief per batch
     python src/grade.py check runs/_grading/grades.jsonl    # validate grader output against the rubric's rules
     python src/grade.py summarize runs/_grading/grades.jsonl  # per-run grades.jsonl + grades.md, and comparison.md
@@ -14,6 +15,7 @@ import collections
 import json
 import random
 import re
+import string
 from pathlib import Path
 
 from evaluate import gold_pages, load_sheet
@@ -85,6 +87,8 @@ def packet(args):
     for r in load_sheet("TabularEvidence"):
         tab[r["question_id"]].append({"role": r["evidence_role"], "result": (r["supporting_rows_or_result"] or "")[:3000]})
     runs = load_runs(args.runs)
+    old = json.loads(Path(args.extend).read_text()) if args.extend else None
+    old_runs = load_runs(old["runs"]) if old else {}             # --extend: runs already graded; their answers keep their labels
     ids = [i for i in qs if qs[i]["split"] == args.split and any(i in r for r in runs.values()) and (not args.ids or i in args.ids)]
     GRADING.mkdir(parents=True, exist_ok=True)
     out, labels = [], {}
@@ -96,7 +100,19 @@ def packet(args):
         order = list(groups.items())
         random.Random(f"{args.seed}-{qid}").shuffle(order)
         cands, labels[qid] = [], {}
-        for letter, (answer, ds) in zip("ABCDEFGH", order):
+        letters = iter(string.ascii_uppercase)
+        if old:                                                  # identical to an earlier answer: same label, graded already
+            labels[qid] = {k: list(v) for k, v in old["labels"].get(qid, {}).items()}
+            by_answer = {(old_runs[ds[0]][qid].get("answer") or f"(run error) {old_runs[ds[0]][qid].get('error', '')}"): k
+                         for k, ds in labels[qid].items()}
+            fresh = []
+            for answer, ds in order:
+                if answer in by_answer:
+                    labels[qid][by_answer[answer]] += ds
+                else:
+                    fresh.append((answer, ds))
+            order, letters = fresh, (c for c in string.ascii_uppercase if c not in labels[qid])
+        for letter, (answer, ds) in zip(letters, order):
             rec = runs[ds[0]][qid]
             att = (rec.get("sql_attempts") or [{}])[-1]
             c = {"label": letter, "answer": answer,
@@ -107,13 +123,16 @@ def packet(args):
                 c["retrieved_text"] = [{"where": f"{h['paper']} p.{h['pages']}", "text": h.get("text", "")[:1500]} for h in rec.get("retrieved") or []]
             cands.append(c); labels[qid][letter] = ds
         q = qs[qid]
+        if old and not cands:
+            continue
         out.append({"question_id": qid, "question": q["question"], "source_type": q["data_source_type"], "answerable": q["answerable"],
                     "reference_answer": q["reference_answer"], "notes": re.sub(r"\bQ(05|10|19|22|26|28|33|36|38|41)\b", "another question", q["notes"] or ""), "gold_evidence": ev[qid], "gold_sql_result": tab.get(qid) or None,
                     "candidates": cands})
-    with open(GRADING / "packets.jsonl", "w", encoding="utf-8") as f:
+    tag = f"_{args.tag}" if args.tag else ""
+    with open(GRADING / f"packets{tag}.jsonl", "w", encoding="utf-8") as f:
         f.writelines(json.dumps(p, ensure_ascii=False) + "\n" for p in out)
-    (GRADING / "key.json").write_text(json.dumps({"runs": args.runs, "seed": args.seed, "labels": labels}, indent=1))
-    print(f"{len(out)} packets, {sum(len(p['candidates']) for p in out)} candidates -> {GRADING}")
+    (GRADING / f"key{tag}.json").write_text(json.dumps({"runs": (old["runs"] if old else []) + args.runs, "seed": args.seed, "labels": labels}, indent=1))
+    print(f"{len(out)} packets, {sum(len(p['candidates']) for p in out)} candidates -> {GRADING} (packets{tag}.jsonl, key{tag}.json)")
 
 
 def read_grades(path):
@@ -171,7 +190,7 @@ label, why).
 
 
 def batches(args):
-    packets = [json.loads(l) for l in open(GRADING / "packets.jsonl", encoding="utf-8")]
+    packets = [json.loads(l) for l in open(args.packets or GRADING / "packets.jsonl", encoding="utf-8")]
     packets = [p for p in packets if not args.ids or p["question_id"] in args.ids]
     (GRADING / "batches").mkdir(exist_ok=True)
     (GRADING / "briefs").mkdir(exist_ok=True)
@@ -208,7 +227,7 @@ def bootstrap(diffs, n=2000):
 
 def summarize(args):
     meta = {q["question_id"]: q for q in load_sheet("Questions")}
-    keyfile = json.loads((GRADING / "key.json").read_text())
+    keyfile = json.loads(Path(args.key or GRADING / "key.json").read_text())
     per_run = collections.defaultdict(dict)                      # run -> question_id -> grade
     for g in read_grades(args.grades):
         for run in keyfile["labels"][g["question_id"]][g["label"]]:
@@ -255,6 +274,8 @@ def summarize(args):
         lines += paired(base, [r for r in names if r != base])
         if "runs/chunk_paper" in per_run and "runs/no_embedding" in per_run:
             lines += paired("runs/no_embedding", ["runs/chunk_paper"])
+        if "runs/token_k20" in per_run:                          # is more text, not whole papers, the cause of the gain?
+            lines += paired("runs/token_k20", [r for r in ("runs/chunk_paper", "runs/no_embedding") if r in per_run])
         ids = sorted({i for r in names for i in per_run[r]})
         lines += ["", "| ID | " + " | ".join(names) + " |", "|---|" + "---|" * len(names)]
         lines += [f"| {i} | " + " | ".join(str(per_run[r][i]["score"]) if i in per_run[r] else "-" for r in names) + " |" for i in ids]
@@ -278,7 +299,7 @@ def agree(args):
              "Rows are the first grader's score, columns the second's.", "", "| | 0 | 1 | 2 |", "|---|---|---|---|"]
     lines += [f"| {i} | " + " | ".join(str(obs[i, j]) for j in cats) + " |" for i in cats]
     lines += ["", "Disagreements: " + ", ".join(f"{k[0]}/{k[1]} ({a[k]} vs {b[k]})" for k in keys if a[k] != b[k]) + "."]
-    (GRADING / "agreement.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (GRADING / args.out).write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
 
 
@@ -291,7 +312,10 @@ if __name__ == "__main__":
     p.add_argument("--split", default="development", choices=["development", "held-out"])
     p.add_argument("--seed", default="0")
     p.add_argument("--with-text", action="store_true")
+    p.add_argument("--extend", help="key.json of earlier graded runs: only answers that differ from theirs get a packet")
+    p.add_argument("--tag", default="", help="write packets_<tag>.jsonl and key_<tag>.json instead of overwriting packets.jsonl and key.json")
     b = sub.add_parser("batches")
+    b.add_argument("--packets", help="packets file to split (default runs/_grading/packets.jsonl)")
     b.add_argument("--size", type=int, default=8)
     b.add_argument("--ids", nargs="*", help="only these questions")
     b.add_argument("--prefix", default="", help="batch file names batch_<prefix><n>.jsonl (so earlier batches are not overwritten)")
@@ -300,8 +324,10 @@ if __name__ == "__main__":
     c.add_argument("--packets", help="packets file to check coverage against (default runs/_grading/packets.jsonl)")
     s = sub.add_parser("summarize")
     s.add_argument("grades")
+    s.add_argument("--key", help="key file mapping labels to runs (default runs/_grading/key.json)")
     g = sub.add_parser("agree")
     g.add_argument("first")
     g.add_argument("second")
+    g.add_argument("--out", default="agreement.md", help="file name under runs/_grading/")
     a = ap.parse_args()
     {"packet": packet, "batches": batches, "check": check, "summarize": summarize, "agree": agree}[a.cmd](a)
