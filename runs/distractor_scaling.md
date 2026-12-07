@@ -1,0 +1,29 @@
+# Distractor scaling
+
+15 papers plus M distractor arXiv papers (title and abstract only, cs.LG, cs.CV and cs.CL, 2017-2025, 9777 fetched). 28 text-involving development questions, no answer-model calls. Paper-level retrieval over title and the first 300 abstract words. A distractor never counts as a hit. Sizes 100 and 1,000 are means over 5 random samples (range in brackets); 0 and the full set are single samples. 'Papers retrieved' is the share of a question's required papers in the top N, 'all needed' the share of questions with every required paper in the top N, and 'gold pages' the share of the workbook's evidence pages inside the retrieved papers (a whole paper covers all its pages).
+
+| Method | Distractors | Papers retrieved, N=3 | All needed, N=3 | Gold pages, N=3 | Papers retrieved, N=10 | All needed, N=10 |
+|---|---|---|---|---|---|---|
+| dense | 0 | 0.97 | 0.96 | 0.97 | 0.99 | 0.96 |
+| dense | 100 | 0.93 [0.87-0.96] | 0.90 [0.82-0.93] | 0.93 [0.86-0.96] | 0.98 [0.97-0.99] | 0.96 [0.96-0.96] |
+| dense | 1,000 | 0.71 [0.68-0.76] | 0.64 [0.57-0.71] | 0.71 [0.67-0.76] | 0.89 [0.83-0.92] | 0.86 [0.79-0.89] |
+| dense | 9,777 | 0.46 | 0.36 | 0.47 | 0.68 | 0.61 |
+| bm25 | 0 | 0.90 | 0.86 | 0.90 | 0.99 | 0.96 |
+| bm25 | 100 | 0.82 [0.81-0.85] | 0.74 [0.71-0.79] | 0.82 [0.81-0.85] | 0.93 [0.90-0.97] | 0.89 [0.86-0.93] |
+| bm25 | 1,000 | 0.72 [0.69-0.74] | 0.60 [0.57-0.64] | 0.71 [0.68-0.74] | 0.82 [0.81-0.83] | 0.74 [0.71-0.75] |
+| bm25 | 9,777 | 0.53 | 0.46 | 0.53 | 0.69 | 0.57 |
+| hybrid | 0 | 0.97 | 0.93 | 0.97 | 0.99 | 0.96 |
+| hybrid | 100 | 0.96 [0.93-0.97] | 0.91 [0.89-0.93] | 0.96 [0.94-0.97] | 0.99 [0.98-0.99] | 0.96 [0.96-0.96] |
+| hybrid | 1,000 | 0.75 [0.73-0.76] | 0.67 [0.64-0.71] | 0.75 [0.72-0.77] | 0.97 [0.97-0.97] | 0.93 [0.93-0.93] |
+| hybrid | 9,777 | 0.53 | 0.43 | 0.52 | 0.72 | 0.64 |
+
+Papers retrieved at N=3 by question type, with 0 and 9,777 distractors:
+
+| Method | Distractors | conceptual (n=6) | cross-paper (n=9) | cross-source (n=7) | factual (n=4) | insufficient-evidence (n=2) |
+|---|---|---|---|---|---|---|
+| dense | 0 | 1.00 | 0.92 | 1.00 | 1.00 | 1.00 |
+| dense | 9,777 | 0.50 | 0.44 | 0.14 | 0.75 | 1.00 |
+| bm25 | 0 | 0.83 | 0.91 | 0.86 | 1.00 | 1.00 |
+| bm25 | 9,777 | 0.67 | 0.43 | 0.29 | 0.75 | 1.00 |
+| hybrid | 0 | 1.00 | 0.91 | 1.00 | 1.00 | 1.00 |
+| hybrid | 9,777 | 0.67 | 0.55 | 0.00 | 1.00 | 1.00 |

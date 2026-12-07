@@ -1,0 +1,24 @@
+{"size": 9777, "question_id": "Q01", "chosen_rows": [1, 240, 96], "reply": "[3, 1, 2]"}
+{"size": 9777, "question_id": "Q02", "chosen_rows": [12], "reply": "[1]"}
+{"size": 9777, "question_id": "Q03", "chosen_rows": [5], "reply": "[1]"}
+{"size": 9777, "question_id": "Q04", "chosen_rows": [8], "reply": "[1]"}
+{"size": 9777, "question_id": "Q06", "chosen_rows": [0, 6902, 8849], "reply": "[14, 2, 85]"}
+{"size": 9777, "question_id": "Q07", "chosen_rows": [3, 1645, 1666], "reply": "[1, 93, 68]"}
+{"size": 9777, "question_id": "Q08", "chosen_rows": [10, 348, 240], "reply": "[1, 6, 93]"}
+{"size": 9777, "question_id": "Q09", "chosen_rows": [6, 3309, 2565], "reply": "[1, 28, 7]"}
+{"size": 9777, "question_id": "Q11", "chosen_rows": [2, 0, 4759], "reply": "[19, 1, 82]"}
+{"size": 9777, "question_id": "Q12", "chosen_rows": [5, 4, 5562], "reply": "[1, 2, 25]"}
+{"size": 9777, "question_id": "Q13", "chosen_rows": [11, 3, 1698], "reply": "[57, 11, 4]"}
+{"size": 9777, "question_id": "Q14", "chosen_rows": [6, 4273, 3], "reply": "[1, 189, 7]"}
+{"size": 9777, "question_id": "Q15", "chosen_rows": [12, 3, 5248], "reply": "[1, 3, 8]"}
+{"size": 9777, "question_id": "Q16", "chosen_rows": [8, 7, 7760], "reply": "[2, 8, 29]"}
+{"size": 9777, "question_id": "Q17", "chosen_rows": [8, 9, 3227], "reply": "[1, 10, 109]"}
+{"size": 9777, "question_id": "Q18", "chosen_rows": [11], "reply": "[1]"}
+{"size": 9777, "question_id": "Q20", "chosen_rows": [14, 9144, 9462], "reply": "[1, 2, 6]"}
+{"size": 9777, "question_id": "Q31", "chosen_rows": [2, 5186, 1845], "reply": "[6, 1, 20]"}
+{"size": 9777, "question_id": "Q32", "chosen_rows": [1], "reply": "[4]"}
+{"size": 9777, "question_id": "Q34", "chosen_rows": [4, 1685, 5256], "reply": "[8, 4, 7]"}
+{"size": 9777, "question_id": "Q35", "chosen_rows": [2, 5006, 1081], "reply": "[98, 3, 8]"}
+{"size": 9777, "question_id": "Q37", "chosen_rows": [2, 1, 1081], "reply": "[58, 51, 44]"}
+{"size": 9777, "question_id": "Q39", "chosen_rows": [3, 1, 1081], "reply": "[5, 131, 156]"}
+{"size": 9777, "question_id": "Q40", "chosen_rows": [1, 6226, 6213], "reply": "[28, 1, 13]"}
